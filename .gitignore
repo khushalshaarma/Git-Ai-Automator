@@ -1,7 +1,27 @@
-/.venv
-node_modules
-frontend/node_modules
+# Python virtual env
+.venv/
+backend/.venv/
+
+# Python cache
 backend/*.pyc
-backend/__pycache__
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+
+# Env files (secrets)
+.env
+.env.*
 **/local.env
-/.env
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
