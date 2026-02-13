@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hacker / coder room theme - neon, glass, subtle motion */
+:root{
+  --bg-1: #02060a; /* page base */
+  --bg-2: radial-gradient(1200px 600px at 10% 10%, #041426 0%, transparent 10%),
+           radial-gradient(900px 400px at 90% 90%, #0a1422 0%, transparent 12%),
+           linear-gradient(180deg,#03060b 0%, #071018 100%);
+  --panel: rgba(255,255,255,0.02);
+  --panel-2: rgba(255,255,255,0.03);
+  --muted: #9fb6c7;
+  --accent: #00ff9f; /* neon green */
+  --accent-2: #4be1ff; /* cyan */
+  --glass-border: rgba(255,255,255,0.04);
+  --neon-glow: 0 6px 30px rgba(0,255,159,0.08);
+  --text: #dfeef8;
+}
+
+/* base + font choices: use a code-friendly font for the app header and panels */
+html, body, #__next {
+  height: 100%;
+  background: transparent;
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* blurred background image layer */
+body::before {
+  content: '';
+  position: fixed; inset: -8%; pointer-events: none;
+  background: url('/img/GitHub-headpic.jpeg') center/cover no-repeat fixed;
+  filter: blur(8px);
+  opacity: 1;
+  transform: scale(1.02);
+  z-index: -2;
+}
+
+/* soft gradient atmosphere above the image */
+body::after {
+  content: '';
+  position: fixed; inset: 0; pointer-events: none;
+  background: var(--bg-2);
+  opacity: 0.35;
+  z-index: -1;
+}
+
+/* moving subtle scanlines to feel like an old terminal */
+html::after {
+  content: '';
+  position: fixed; inset: 0; pointer-events: none;
+  background-image: linear-gradient(rgba(255,255,255,0.01) 1px, transparent 1px);
+  background-size: 100% 28px;
+  mix-blend-mode: overlay;
+  opacity: 0.45;
+  animation: scan 8s linear infinite;
+}
+@keyframes scan { from { background-position-y: 0 } to { background-position-y: -56px } }
+
+/* Glass panels used around the app */
+.glass {
+  background-color: linear-gradient(180deg, rgba(255,255,255,0.014), rgba(255,255,255,0.01));
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(8px) saturate(120%);
+  box-shadow: var(--neon-glow);
+}
+
+.glass-2 {
+  background-color: rgba(255,255,255,0.018);
+  border: 1px solid rgba(255,255,255,0.02);
+  backdrop-filter: blur(10px) saturate(115%);
+}
+
+.muted { color: var(--muted); }
+
+/* Headings with slight neon outline */
+h1, h2, h3 { text-shadow: 0 1px 0 rgba(0,0,0,0.6), 0 0 8px rgba(0,180,120,0.03); }
+
+/* Buttons - neon/terminal style */
+.btn-primary {
+  background: #0b0b0b;
+  color: #f5f5f5;
+  padding: .6rem 1rem;
+  border-radius: .5rem;
+  font-weight: 700;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: transform .12s ease, box-shadow .12s ease, filter .12s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.45);
+  filter: brightness(1.08);
+}
+.btn-primary:active { transform: translateY(-1px); }
+
+.btn-ghost {
+  background: #0b0b0b;
+  color: #f5f5f5;
+  padding: .5rem .9rem;
+  border-radius: .5rem;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: background .12s ease, transform .12s ease;
+}
+.btn-ghost:hover {
+  background: #121212;
+  transform: translateY(-2px);
+}
+
+/* Inputs and textareas - neon underline + glass + animated focus */
+.input, .textarea {
+  background: rgba(0,0,0,0.14);
+  border: 1px solid rgba(255,255,255,0.03);
+  color: var(--text);
+  padding: .6rem .85rem;
+  border-radius: .45rem;
+  transition: box-shadow .12s ease, border-color .12s ease, transform .08s ease;
+  outline: none;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, 'Fira Code', 'Source Code Pro', monospace;
+}
+.input::placeholder, .textarea::placeholder { color: rgba(223,238,248,0.45); }
+.input:focus, .textarea:focus {
+  border-color: rgba(0,255,159,0.18);
+  box-shadow: 0 8px 30px rgba(0,255,159,0.04), 0 0 20px rgba(75,225,255,0.03) inset;
+  transform: translateY(-2px);
+}
+
+/* floating glow caret for textarea (visual only) */
+.textarea { position: relative; }
+
+/* Repo list items - terminal row feel */
+.repo-item {
+  transition: transform .14s cubic-bezier(.2,.9,.2,1), box-shadow .14s ease, border-left-color .14s ease;
+  position: relative;
+  overflow: hidden;
+}
+.repo-item:hover {
+  transform: translateY(-6px) scale(1.005);
+  box-shadow: 0 20px 50px rgba(2,6,10,0.6), 0 0 30px rgba(0,255,159,0.02);
+}
+.repo-item::before {
+  content: '';
+  position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+  background: linear-gradient(180deg, rgba(0,255,159,0.9), rgba(75,225,255,0.6));
+  transform: translateX(-100%);
+  transition: transform .2s ease;
+}
+.repo-item:hover::before { transform: translateX(0%); }
+.repo-selected { box-shadow: 0 18px 40px rgba(0,255,159,0.06); border-left: 3px solid rgba(0,255,159,0.18); }
+
+pre { background: linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.3)); border-radius: .5rem; padding: .75rem; }
+
+/* console like diff highlight lines */
+.diff-added { background: rgba(0,255,100,0.03); border-left: 4px solid rgba(0,255,100,0.12); }
+.diff-removed { background: rgba(255,80,80,0.03); border-left: 4px solid rgba(255,80,80,0.12); }
+
+/* custom scrollbar for panels */
+.scrollbar::-webkit-scrollbar { height: 8px; width: 10px }
+.scrollbar::-webkit-scrollbar-track { background: transparent }
+.scrollbar::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.04); border-radius: 999px; border: 2px solid transparent; background-clip: padding-box }
+
+/* small UI niceties */
+.muted.small { color: rgba(159,182,199,0.7); font-size: .85rem }
+
+/* Neon title and typing cursor */
+.neon-title {
+  font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, 'Courier New', monospace;
+  color: var(--accent-2);
+  text-shadow: 0 0 8px rgba(75,225,255,0.12), 0 0 30px rgba(0,255,159,0.03);
+  letter-spacing: 0.6px;
+}
+.typing-cursor {
+  display: inline-block;
+  width: 10px;
+  height: 1.1em;
+  margin-left: 6px;
+  background: linear-gradient(180deg, var(--accent-2), var(--accent));
+  border-radius: 2px;
+  animation: blink 1s steps(2, start) infinite;
+}
+@keyframes blink { 50% { opacity: 0 } }

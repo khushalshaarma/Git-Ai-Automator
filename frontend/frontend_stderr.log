@@ -1,0 +1,192 @@
+Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.
+Learn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor
+    at LinkComponent (webpack-internal:///./node_modules/next/dist/client/link.js:267:23)
+    at renderWithHooks (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5658:16)
+    at renderForwardRef (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5842:18)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6005:11)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderChildrenArray (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6211:7)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6141:7)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderHostElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5642:3)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5952:5)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.
+Learn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor
+    at LinkComponent (webpack-internal:///./node_modules/next/dist/client/link.js:267:23)
+    at renderWithHooks (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5658:16)
+    at renderForwardRef (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5842:18)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6005:11)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderChildrenArray (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6211:7)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6141:7)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderHostElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5642:3)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5952:5)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.
+Learn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor
+    at LinkComponent (webpack-internal:///./node_modules/next/dist/client/link.js:267:23)
+    at renderWithHooks (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5658:16)
+    at renderForwardRef (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5842:18)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6005:11)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderChildrenArray (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6211:7)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6141:7)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderHostElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5642:3)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5952:5)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+ ⨯ node_modules\next\dist\client\link.js (272:22) @ LinkComponent
+ ⨯ Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.
+Learn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor
+    at LinkComponent (webpack-internal:///./node_modules/next/dist/client/link.js:267:23)
+    at renderWithHooks (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5658:16)
+    at renderForwardRef (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5842:18)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6005:11)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderChildrenArray (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6211:7)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6141:7)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderHostElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5642:3)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5952:5)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14) {
+  page: '/'
+}
+null
+ ⨯ node_modules\next\dist\client\link.js (272:22) @ LinkComponent
+ ⨯ Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.
+Learn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor
+    at LinkComponent (webpack-internal:///./node_modules/next/dist/client/link.js:267:23)
+    at renderWithHooks (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5658:16)
+    at renderForwardRef (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5842:18)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6005:11)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderChildrenArray (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6211:7)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6141:7)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderHostElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5642:3)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5952:5)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14) {
+  page: '/'
+}
+null
+ ⨯ node_modules\next\dist\client\link.js (272:22) @ LinkComponent
+ ⨯ Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.
+Learn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor
+    at LinkComponent (webpack-internal:///./node_modules/next/dist/client/link.js:267:23)
+    at renderWithHooks (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5658:16)
+    at renderForwardRef (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5842:18)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6005:11)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderChildrenArray (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6211:7)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6141:7)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderHostElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5642:3)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5952:5)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14) {
+  page: '/'
+}
+null
+Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.
+Learn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor
+    at LinkComponent (webpack-internal:///./node_modules/next/dist/client/link.js:267:23)
+    at renderWithHooks (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5658:16)
+    at renderForwardRef (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5842:18)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6005:11)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderChildrenArray (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6211:7)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6141:7)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderHostElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5642:3)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5952:5)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+ ⨯ node_modules\next\dist\client\link.js (272:22) @ LinkComponent
+ ⨯ Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.
+Learn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor
+    at LinkComponent (webpack-internal:///./node_modules/next/dist/client/link.js:267:23)
+    at renderWithHooks (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5658:16)
+    at renderForwardRef (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5842:18)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6005:11)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderChildrenArray (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6211:7)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6141:7)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderHostElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5642:3)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5952:5)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14) {
+  page: '/'
+}
+null
+Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.
+Learn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor
+    at LinkComponent (webpack-internal:///./node_modules/next/dist/client/link.js:267:23)
+    at renderWithHooks (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5658:16)
+    at renderForwardRef (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5842:18)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6005:11)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderChildrenArray (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6211:7)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6141:7)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderHostElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5642:3)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5952:5)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+ ⨯ node_modules\next\dist\client\link.js (272:22) @ LinkComponent
+ ⨯ Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.
+Learn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor
+    at LinkComponent (webpack-internal:///./node_modules/next/dist/client/link.js:267:23)
+    at renderWithHooks (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5658:16)
+    at renderForwardRef (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5842:18)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6005:11)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderChildrenArray (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6211:7)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6141:7)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14)
+    at renderNode (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6259:12)
+    at renderHostElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5642:3)
+    at renderElement (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:5952:5)
+    at renderNodeDestructiveImpl (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6104:11)
+    at renderNodeDestructive (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\react-dom\cjs\react-dom-server.browser.development.js:6076:14) {
+  page: '/'
+}
+null
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+^C

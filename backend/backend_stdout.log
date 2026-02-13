@@ -1,0 +1,4 @@
+INFO:     127.0.0.1:60883 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60885 - "GET /login HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:64422 - "GET /login HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:59774 - "GET /login HTTP/1.1" 307 Temporary Redirect

@@ -1,0 +1,50 @@
+
+> ai-github-dev-assistant-frontend@0.1.0 dev
+> next dev
+
+
+   We detected TypeScript in your project and reconfigured your tsconfig.json file for you. Strict-mode is set to false by default.
+   The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+   	- incremental was set to true
+   	- include was updated to add '.next/types/**/*.ts'
+   	- plugins was updated to add { name: 'next' }
+
+   Downloading swc package @next/swc-win32-x64-msvc...
+ZlibError: zlib: unexpected end of file
+    at Unzip.write (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:29783)
+    at Unzip.flush (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:29247)
+    at Unzip.end (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:29325)
+    at Unpack.end (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:62061)
+    at Yallist.<anonymous> (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:12910)
+    at Yallist.forEach (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:94128)
+    at ReadStream.emit (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:12835)
+    at ReadStream.emit (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:4696)
+    at [maybeEmitEnd] (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:12372)
+    at ReadStream.emit (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:13177) {
+  code: 'Z_BUF_ERROR',
+  errno: -5,
+  recoverable: false,
+  file: 'C:\\Users\\mukun\\AppData\\Local\\next-swc\\swc-win32-x64-msvc-13.5.2.tgz',
+  cwd: 'C:/Users/mukun/Downloads/git - Copy/frontend/node_modules/next/next-swc-fallback/@next/swc-win32-x64-msvc',
+  tarCode: 'TAR_ABORT'
+}
+ZlibError: zlib: unexpected end of file
+    at Unzip.write (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:29783)
+    at Unzip.flush (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:29247)
+    at Unzip.end (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:29325)
+    at Unpack.end (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:62061)
+    at Yallist.<anonymous> (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:12910)
+    at Yallist.forEach (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:94128)
+    at ReadStream.emit (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:12835)
+    at ReadStream.emit (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:4696)
+    at [maybeEmitEnd] (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:12372)
+    at ReadStream.emit (C:\Users\mukun\Downloads\git - Copy\frontend\node_modules\next\dist\compiled\tar\index.js:1:13177) {
+  code: 'Z_BUF_ERROR',
+  errno: -5,
+  recoverable: false,
+  file: 'C:\\Users\\mukun\\AppData\\Local\\next-swc\\swc-win32-x64-msvc-13.5.2.tgz',
+  cwd: 'C:/Users/mukun/Downloads/git - Copy/frontend/node_modules/next/next-swc-fallback/@next/swc-win32-x64-msvc',
+  tarCode: 'TAR_ABORT'
+}
+[?25h

@@ -1,0 +1,17 @@
+
+> ai-github-dev-assistant-frontend@0.1.0 dev
+> next dev
+
+  ▲ Next.js 13.5.2
+  - Local:        http://localhost:3000
+
+ ✓ Ready in 6.8s
+ ✓ Compiled /not-found in 3s (387 modules)
+ ○ compiling / ...
+ ✓ Compiled / in 14.9s (591 modules)
+ ✓ Compiled in 1020ms (591 modules)
+ ✓ Compiled /_error in 607ms (593 modules)
+ ✓ Compiled in 544ms (408 modules)
+ ✓ Compiled /login in 423ms (414 modules)
+ ○ compiling /not-found ...
+ ✓ Compiled /not-found in 3.1s (598 modules)
